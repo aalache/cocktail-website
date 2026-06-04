@@ -1,7 +1,7 @@
 import './App.css'
 import { ScrollTrigger , SplitText } from 'gsap/all'
 import  gsap  from 'gsap'
-import { Hero , Navbar } from './components';
+import { Hero, Navbar, Cocktails } from './components';
 
 gsap.registerPlugin(ScrollTrigger,SplitText);
 
@@ -11,7 +11,7 @@ function App() {
     <main>
       <Navbar/>
       <Hero/>
-      <div className='h-dvh'></div>
+      <Cocktails/>
     </main>
   )
 }

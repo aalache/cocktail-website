@@ -49,7 +49,7 @@ function Hero() {
 
         // video timeline animation
         const startValue = isMobile ? 'top 50%' : 'top 20%';
-        const endValue = isMobile ? 'bottom top' : 'bottom top';
+        const endValue = isMobile ? '210% top' : 'bottom top';
 
         const videoTimeline = gsap.timeline({
             scrollTrigger: {
