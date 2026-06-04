@@ -197,7 +197,7 @@ body {
         @apply min-h-screen py-28 2xl:px-0 px-5 container mx-auto;
 
         .content {
-            @apply grid grid-cols-1 lg:grid-cols-12 gap-5;
+            @apply grid grid-cols-1 lg:grid-cols-12 gap-5 mb-8;
 
             h2 {
                 @apply text-5xl md:text-6xl font-modern-negra max-w-lg;
@@ -225,7 +225,7 @@ body {
         }
 
         .top-grid {
-            @apply grid grid-cols-1 xl:grid-cols-12 gap-5 mb-5 md:px-0 px-5;
+            @apply grid grid-cols-1 xl:grid-cols-12 gap-5 mb-4 md:px-0 px-5;
 
             > div {
                 @apply rounded-3xl overflow-hidden h-72 relative;
